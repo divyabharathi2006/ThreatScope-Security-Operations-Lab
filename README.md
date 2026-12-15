@@ -1,7 +1,16 @@
 <!-- cinematic-vfx-2026:begin -->
-<p align="center">
-  <img src="./readme-vfx/cinematic-2026.svg" width="100%" alt="THREATSCOPE — INVESTIGATE / ANALYZE / DEFEND" />
-</p>
+<p align="center"><img src="./readme-vfx/cinematic-2026.svg" width="100%" alt="Project-specific animated artwork" /></p>
+
+## Investigation notebook
+
+> A browser-based defensive security lab for learning how to organize evidence and analyze indicators.
+
+- **Observe:** review the lab's sample indicators.
+- **Analyze:** organize the supplied evidence and case context.
+- **Document:** record findings in the learning workspace.
+
+The case graph is illustrative, not an active incident.
+
 <!-- cinematic-vfx-2026:end -->
 
 
